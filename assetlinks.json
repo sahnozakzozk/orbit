@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.aliabbas.ascend",
+    "sha256_cert_fingerprints": ["0B:30:2C:75:DF:75:BC:62:F5:B2:0C:FB:40:23:90:A2:18:6C:19:98:0B:91:E2:FF:03:E0:A7:E1:4D:CF:70:EB"]
+  }
+}]
